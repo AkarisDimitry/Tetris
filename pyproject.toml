@@ -1,0 +1,36 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pastel-stack-lab"
+version = "0.2.0"
+description = "An original pastel falling-shape puzzle with a testable game engine"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = ["pygame>=2.5"]
+authors = [{name = "Juan Manuel Lombardi"}]
+
+[project.scripts]
+pastel-stack = "pastel_stack.app:main"
+
+[project.optional-dependencies]
+dev = ["pytest>=8", "ruff"]
+docs = ["sphinx", "sphinx-rtd-theme"]
+examples = ["Pillow>=10"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 100
+
+[tool.ruff.lint]
+select = ["E4", "E7", "E9", "F", "I"]
+
+[tool.ruff.lint.per-file-ignores]
+"main.py" = ["E402"]

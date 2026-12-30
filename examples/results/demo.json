@@ -1,0 +1,22 @@
+{
+  "seed": 31,
+  "width": 12,
+  "height": 18,
+  "pieces_locked": 30,
+  "rows_cleared": 9,
+  "score": 1156,
+  "best_streak": 2,
+  "piece_counts": {
+    "I": 5,
+    "S": 4,
+    "L": 5,
+    "J": 4,
+    "Z": 4,
+    "T": 4,
+    "O": 4
+  },
+  "clear_counts": {
+    "2": 2,
+    "1": 5
+  }
+}
